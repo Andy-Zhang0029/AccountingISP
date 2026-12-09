@@ -4,312 +4,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Cortizol Company | Slot Machine Merchandising</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #111;
-            color: white;
-        }
-
-        /* Header */
-        header {
-            background-color: #1b1b1b;
-            padding: 22px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 2px solid #c9a227;
-        }
-
-        .logo {
-            font-size: 25px;
-            font-weight: bold;
-            color: #d4af37;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 25px;
-        }
-
-        nav a:hover {
-            color: #d4af37;
-        }
-
-        /* Hero */
-        .hero {
-            min-height: 430px;
-            background: linear-gradient(
-                rgba(0,0,0,0.55),
-                rgba(0,0,0,0.85)
-            ), url("https://images.unsplash.com/photo-1606167668584-78701c57f13d?w=1600")
-            center/cover;
-
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 30px;
-        }
-
-        .hero h1 {
-            font-size: 52px;
-            color: #d4af37;
-            margin-bottom: 15px;
-        }
-
-        .hero p {
-            font-size: 19px;
-            margin-bottom: 25px;
-        }
-
-        .button {
-            background-color: #d4af37;
-            color: #111;
-            padding: 14px 30px;
-            text-decoration: none;
-            font-weight: bold;
-            border-radius: 4px;
-        }
-
-        .button:hover {
-            background-color: #f1d675;
-        }
-
-        /* Products */
-        .products {
-            padding: 65px 8%;
-            text-align: center;
-        }
-
-        .products h2 {
-            color: #d4af37;
-            font-size: 32px;
-            margin-bottom: 15px;
-        }
-
-        .section-description {
-            color: #aaa;
-            margin-bottom: 35px;
-        }
-
-        .product-container {
-            display: flex;
-            justify-content: center;
-            gap: 25px;
-            flex-wrap: wrap;
-        }
-
-        .product-card {
-            background-color: #222;
-            width: 280px;
-            padding: 25px;
-            border-radius: 8px;
-            border: 1px solid #444;
-        }
-
-        .product-card img {
-            width: 100%;
-            height: 180px;
-            object-fit: cover;
-            border-radius: 5px;
-            margin-bottom: 20px;
-        }
-
-        .product-card h3 {
-            color: #d4af37;
-            margin-bottom: 12px;
-        }
-
-        .product-card p {
-            color: #bbb;
-            line-height: 1.5;
-        }
-
-        /* Company */
-        .about {
-            background-color: #1b1b1b;
-            padding: 60px 10%;
-            text-align: center;
-        }
-
-        .about h2 {
-            color: #d4af37;
-            margin-bottom: 20px;
-        }
-
-        .about p {
-            color: #ccc;
-            line-height: 1.8;
-            max-width: 800px;
-            margin: auto;
-        }
-
-        /* Services */
-        .services {
-            padding: 60px 8%;
-            text-align: center;
-        }
-
-        .services h2 {
-            color: #d4af37;
-            margin-bottom: 30px;
-        }
-
-        .service-list {
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            flex-wrap: wrap;
-        }
-
-        .service {
-            max-width: 250px;
-        }
-
-        .service h3 {
-            margin-bottom: 12px;
-            color: #d4af37;
-        }
-
-        .service p {
-            color: #aaa;
-            line-height: 1.5;
-        }
-
-        /* Footer */
-        footer {
-            background-color: #080808;
-            padding: 30px;
-            text-align: center;
-            color: #888;
-            font-size: 13px;
-        }
-
-        @media (max-width: 600px) {
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            nav a {
-                margin: 0 7px;
-                font-size: 13px;
-            }
-
-            .hero h1 {
-                font-size: 36px;
-            }
-        }
-    </style>
+    <title>The Cortizol Company</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <div class="logo">THE CORTIZOL COMPANY</div>
+<header>
+    <div class="logo">THE CORTIZOL COMPANY</div>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#products">Products</a>
-            <a href="#about">About Us</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+    <nav>
+        <a href="./">Home</a>
 
-    <section class="hero" id="home">
-        <h1>THE CORTIZOL COMPANY</h1>
-        <p>Premium Slot Machines. Exceptional Entertainment.</p>
-        <a href="#products" class="button">VIEW OUR PRODUCTS</a>
-    </section>
+        <div class="dropdown">
+            <a href="products.html" class="dropdown-title">
+                Products &#9662;
+            </a>
+            <div class="dropdown-content">
+                <a href="products.html#classic">Classic Series</a>
+                <a href="products.html#premium">Premium Series</a>
+                <a href="products.html#digital">Digital Series</a>
+            </div>
+        </div>
 
-    <section class="products" id="products">
-        <h2>Our Products</h2>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>THE CORTIZOL COMPANY</h1>
+    <p>Premium Slot Machines. Exceptional Entertainment.</p>
+    <a href="products.html" class="button">EXPLORE PRODUCTS</a>
+</section>
+
+<section class="products">
+    <div class="container">
+        <h2>Our Business</h2>
         <p class="section-description">
-            Explore our selection of premium slot machine products.
+            Your trusted source for premium gaming equipment.
         </p>
 
-        <div class="product-container">
-
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=600"
-                     alt="Classic slot machine">
-                <h3>Classic Series</h3>
-                <p>Traditional slot machine designs with timeless
-                   styling and familiar features.</p>
-            </div>
-
-            <div class="product-card">
-                <img src="https://tse1.mm.bing.net/th/id/OIP.ckALw70sucDhRcvCHkTdVgHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
-                     alt="Casino gaming equipment">
-                <h3>Premium Series</h3>
-                <p>Modern gaming cabinets designed with premium
-                   displays and contemporary aesthetics.</p>
-            </div>
-
-            <div class="product-card">
-                <img src="https://tse3.mm.bing.net/th/id/OIP.BaonreqZ3OxgW3MpH7ghFQHaEC?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
-                     alt="Electronic entertainment equipment">
-                <h3>Digital Series</h3>
-                <p>Innovative digital entertainment machines
-                   featuring modern visual designs.</p>
-            </div>
-
-        </div>
-    </section>
-
-    <section class="about" id="about">
-        <h2>About The Cortizol Company</h2>
-        <p>
-            The Cortizol Company is a merchandising business
-            specializing in the distribution and sale of slot machines.
-            We aim to provide businesses in the casino and entertainment
-            industry with quality gaming equipment, reliable service,
-            and a diverse selection of products.
+        <p style="color:#ccc; max-width:750px; margin:auto;">
+            The Cortizol Company specializes in the merchandising
+            and distribution of slot machines. We provide a variety
+            of gaming equipment designed for commercial entertainment
+            venues and casino businesses.
         </p>
-    </section>
+    </div>
+</section>
 
-    <section class="services">
-        <h2>Why Choose Cortizol?</h2>
+<section class="about" style="background:#1b1b1b; padding:50px; text-align:center;">
+    <h2 style="color:#d4af37; margin-bottom:15px;">
+        Discover Cortizol
+    </h2>
+    <p style="color:#ccc; margin-bottom:25px;">
+        Learn more about our company, products, and business values.
+    </p>
+    <a href="about.html" class="button">ABOUT OUR COMPANY</a>
+</section>
 
-        <div class="service-list">
-
-            <div class="service">
-                <h3>Quality Products</h3>
-                <p>Carefully selected machines with attention
-                   to design and product quality.</p>
-            </div>
-
-            <div class="service">
-                <h3>Business Solutions</h3>
-                <p>Product offerings for casinos and other
-                   commercial entertainment venues.</p>
-            </div>
-
-            <div class="service">
-                <h3>Customer Support</h3>
-                <p>Professional assistance throughout
-                   the purchasing process.</p>
-            </div>
-
-        </div>
-    </section>
-
-    <footer id="contact">
-        <p>© 2026 The Cortizol Company. All Rights Reserved.</p>
-        <p>Slot Machine Merchandising & Distribution</p>
-        <p>Contact: sales@cortizolcompany.com</p>
-    </footer>
+<footer>
+    <p>&copy; 2026 The Cortizol Company. All Rights Reserved.</p>
+    <p>Slot Machine Merchandising & Distribution</p>
+</footer>
 
 </body>
 </html>

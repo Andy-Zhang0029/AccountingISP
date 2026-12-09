@@ -6,6 +6,68 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Products | The Cortizol Company</title>
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Wide product banners */
+        .product-section {
+            padding: 50px 0;
+            border-bottom: 1px solid #333;
+        }
+
+        .product-section:nth-child(even) {
+            background-color: #191919;
+        }
+
+        .product-banner {
+            width: 100%;
+            height: 420px;
+            overflow: hidden;
+            margin-bottom: 25px;
+        }
+
+        .product-banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .product-info {
+            width: 84%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .product-info h2 {
+            color: #d4af37;
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .product-info p {
+            color: #ccc;
+            max-width: 800px;
+            line-height: 1.7;
+        }
+
+        .product-label {
+            color: #d4af37;
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 3px;
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 750px) {
+            .product-banner {
+                height: 250px;
+            }
+
+            .product-info {
+                width: 90%;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -37,64 +99,92 @@
     <p>Explore our selection of commercial slot machines.</p>
 </section>
 
-<!-- Classic Series -->
+<!-- CLASSIC SERIES -->
 <section class="product-section" id="classic">
-    <div class="container">
+
+    <div class="product-banner">
+
+        <!-- CLASSIC SERIES IMAGE -->
+        <img
+            src="https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=1800"
+            alt="Classic casino gaming machine">
+
+        <!-- Replace the image URL above with your own image when available -->
+
+    </div>
+
+    <div class="product-info">
+        <div class="product-label">Product Collection 01</div>
+
         <h2>Classic Series</h2>
-        <p class="section-description">
-            Traditional slot machines with timeless designs.
-        </p>
 
-        <div class="product-container">
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=600"
-                     alt="Classic casino machine">
-                <h3>Classic Cabinet</h3>
-                <p>A traditional cabinet design inspired by
-                   classic casino gaming machines.</p>
-            </div>
-        </div>
+        <p>
+            The Classic Series brings traditional casino machine
+            designs to modern entertainment venues. Featuring
+            familiar styling and timeless cabinet designs,
+            these machines are suited for businesses seeking
+            a traditional gaming aesthetic.
+        </p>
     </div>
+
 </section>
 
-<!-- Premium Series -->
+<!-- PREMIUM SERIES -->
 <section class="product-section" id="premium">
-    <div class="container">
-        <h2>Premium Series</h2>
-        <p class="section-description">
-            Modern cabinets with premium visual designs.
-        </p>
 
-        <div class="product-container">
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?w=600"
-                     alt="Premium casino equipment">
-                <h3>Premium Cabinet</h3>
-                <p>A contemporary gaming cabinet designed
-                   for upscale entertainment venues.</p>
-            </div>
-        </div>
+    <div class="product-banner">
+
+        <!-- PREMIUM SERIES IMAGE -->
+        <img
+            src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?w=1800"
+            alt="Premium casino equipment">
+
+        <!-- Replace the image URL above with your own image when available -->
+
     </div>
+
+    <div class="product-info">
+        <div class="product-label">Product Collection 02</div>
+
+        <h2>Premium Series</h2>
+
+        <p>
+            The Premium Series focuses on contemporary gaming
+            equipment with modern visual designs and impressive
+            cabinet appearances. These products are designed
+            for upscale commercial entertainment environments.
+        </p>
+    </div>
+
 </section>
 
-<!-- Digital Series -->
+<!-- DIGITAL SERIES -->
 <section class="product-section" id="digital">
-    <div class="container">
-        <h2>Digital Series</h2>
-        <p class="section-description">
-            Modern electronic gaming equipment.
-        </p>
 
-        <div class="product-container">
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600"
-                     alt="Digital entertainment equipment">
-                <h3>Digital Cabinet</h3>
-                <p>Digital entertainment equipment featuring
-                   modern displays and electronic interfaces.</p>
-            </div>
-        </div>
+    <div class="product-banner">
+
+        <!-- DIGITAL SERIES IMAGE -->
+        <img
+            src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1800"
+            alt="Digital entertainment equipment">
+
+        <!-- Replace the image URL above with your own image when available -->
+
     </div>
+
+    <div class="product-info">
+        <div class="product-label">Product Collection 03</div>
+
+        <h2>Digital Series</h2>
+
+        <p>
+            The Digital Series showcases modern electronic
+            gaming equipment featuring digital interfaces,
+            contemporary displays, and innovative visual
+            designs for commercial entertainment venues.
+        </p>
+    </div>
+
 </section>
 
 <footer>

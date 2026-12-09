@@ -8,63 +8,74 @@
     <link rel="stylesheet" href="style.css">
 
     <style>
-        /* Wide product banners */
+        /* Full-width product sections */
         .product-section {
-            padding: 50px 0;
-            border-bottom: 1px solid #333;
+            width: 100%;
+            padding: 0;
+            margin: 0 0 55px 0;
+            scroll-margin-top: 20px;
         }
 
-        .product-section:nth-child(even) {
-            background-color: #191919;
-        }
-
+        /* Full-width image */
         .product-banner {
             width: 100%;
-            height: 420px;
+            height: 500px;
             overflow: hidden;
-            margin-bottom: 25px;
         }
 
         .product-banner img {
+            display: block;
             width: 100%;
             height: 100%;
             object-fit: cover;
-            display: block;
+            object-position: center;
         }
 
-        .product-info {
-            width: 84%;
-            max-width: 1200px;
-            margin: auto;
+        /* Description box underneath image */
+        .product-caption {
+            width: 100%;
+            background-color: #202020;
+            border-bottom: 2px solid #c9a227;
+            padding: 30px 8%;
         }
 
-        .product-info h2 {
+        .product-caption h2 {
             color: #d4af37;
-            font-size: 32px;
+            font-size: 30px;
             margin-bottom: 12px;
         }
 
-        .product-info p {
+        .product-caption p {
             color: #ccc;
-            max-width: 800px;
-            line-height: 1.7;
+            font-size: 17px;
+            max-width: 900px;
+            line-height: 1.8;
         }
 
         .product-label {
             color: #d4af37;
-            text-transform: uppercase;
             font-size: 12px;
             letter-spacing: 3px;
+            text-transform: uppercase;
             margin-bottom: 8px;
         }
 
+        /* Mobile adjustments */
         @media (max-width: 750px) {
             .product-banner {
-                height: 250px;
+                height: 280px;
             }
 
-            .product-info {
-                width: 90%;
+            .product-caption {
+                padding: 25px 6%;
+            }
+
+            .product-caption h2 {
+                font-size: 25px;
+            }
+
+            .product-caption p {
+                font-size: 15px;
             }
         }
     </style>
@@ -82,6 +93,7 @@
             <a href="products.html" class="dropdown-title">
                 Products &#9662;
             </a>
+
             <div class="dropdown-content">
                 <a href="#classic">Classic Series</a>
                 <a href="#premium">Premium Series</a>
@@ -96,96 +108,111 @@
 
 <section class="page-title">
     <h1>Our Products</h1>
-    <p>Explore our selection of commercial slot machines.</p>
+    <p>Explore our collection of commercial slot machines.</p>
 </section>
 
+
+<!-- ================================= -->
 <!-- CLASSIC SERIES -->
+<!-- ================================= -->
+
 <section class="product-section" id="classic">
 
     <div class="product-banner">
 
         <!-- CLASSIC SERIES IMAGE -->
         <img
-            src="https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=1800"
-            alt="Classic casino gaming machine">
-
-        <!-- Replace the image URL above with your own image when available -->
+            src="https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=2000"
+            alt="Classic casino slot machines">
 
     </div>
 
-    <div class="product-info">
-        <div class="product-label">Product Collection 01</div>
+    <div class="product-caption">
+
+        <div class="product-label">Collection 01</div>
 
         <h2>Classic Series</h2>
 
         <p>
-            The Classic Series brings traditional casino machine
-            designs to modern entertainment venues. Featuring
-            familiar styling and timeless cabinet designs,
-            these machines are suited for businesses seeking
-            a traditional gaming aesthetic.
+            The Classic Series features traditional slot machine
+            designs inspired by the golden age of casino gaming.
+            Combining recognizable styling with timeless
+            aesthetics, these machines are ideal for businesses
+            looking for a traditional casino atmosphere.
         </p>
+
     </div>
 
 </section>
 
+
+<!-- ================================= -->
 <!-- PREMIUM SERIES -->
+<!-- ================================= -->
+
 <section class="product-section" id="premium">
 
     <div class="product-banner">
 
         <!-- PREMIUM SERIES IMAGE -->
         <img
-            src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?w=1800"
-            alt="Premium casino equipment">
-
-        <!-- Replace the image URL above with your own image when available -->
+            src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?w=2000"
+            alt="Premium casino gaming equipment">
 
     </div>
 
-    <div class="product-info">
-        <div class="product-label">Product Collection 02</div>
+    <div class="product-caption">
+
+        <div class="product-label">Collection 02</div>
 
         <h2>Premium Series</h2>
 
         <p>
-            The Premium Series focuses on contemporary gaming
-            equipment with modern visual designs and impressive
-            cabinet appearances. These products are designed
-            for upscale commercial entertainment environments.
+            The Premium Series offers contemporary slot machine
+            designs with sophisticated finishes and modern
+            displays. Developed for upscale entertainment
+            environments, these machines combine visual appeal
+            with modern gaming equipment.
         </p>
+
     </div>
 
 </section>
 
+
+<!-- ================================= -->
 <!-- DIGITAL SERIES -->
+<!-- ================================= -->
+
 <section class="product-section" id="digital">
 
     <div class="product-banner">
 
         <!-- DIGITAL SERIES IMAGE -->
         <img
-            src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1800"
-            alt="Digital entertainment equipment">
-
-        <!-- Replace the image URL above with your own image when available -->
+            src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=2000"
+            alt="Digital gaming equipment">
 
     </div>
 
-    <div class="product-info">
-        <div class="product-label">Product Collection 03</div>
+    <div class="product-caption">
+
+        <div class="product-label">Collection 03</div>
 
         <h2>Digital Series</h2>
 
         <p>
             The Digital Series showcases modern electronic
-            gaming equipment featuring digital interfaces,
-            contemporary displays, and innovative visual
-            designs for commercial entertainment venues.
+            entertainment equipment with advanced display
+            technology and contemporary interfaces.
+            These machines represent the future of digital
+            gaming environments.
         </p>
+
     </div>
 
 </section>
+
 
 <footer>
     <p>&copy; 2026 The Cortizol Company. All Rights Reserved.</p>

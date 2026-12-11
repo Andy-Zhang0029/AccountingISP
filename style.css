@@ -1,250 +1,20 @@
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+/* =================================
+   TEAM SECTION
+================================= */
 
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #293241;
-    color: #E0FBFC;
-    line-height: 1.6;
-}
-
-/* Navigation */
-header {
-    background-color: #3D5A80;
-    padding: 20px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 3px solid #EE6C4D;
-    position: relative;
-    z-index: 10;
-}
-
-.logo {
-    font-size: 23px;
-    font-weight: bold;
-    color: #E0FBFC;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-}
-
-nav a,
-.dropdown-title {
-    color: #E0FBFC;
-    text-decoration: none;
-    font-size: 15px;
-    cursor: pointer;
-}
-
-nav a:hover,
-.dropdown:hover .dropdown-title {
-    color: #EE6C4D;
-}
-
-/* Products dropdown */
-.dropdown {
-    position: relative;
-}
-
-.dropdown-title {
-    display: block;
-}
-
-.dropdown-content {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    min-width: 190px;
-    padding-top: 12px;
-    background-color: #3D5A80;
-    border: 1px solid #98C1D9;
-    border-radius: 5px;
-}
-
-.dropdown-content a {
-    display: block;
-    padding: 10px 15px;
-    white-space: nowrap;
-}
-
-.dropdown-content a:hover {
-    background-color: #293241;
-    color: #EE6C4D;
-}
-
-.dropdown:hover .dropdown-content,
-.dropdown:focus-within .dropdown-content {
-    display: block;
-}
-
-/* General sections */
-.container {
-    width: 84%;
-    max-width: 1200px;
-    margin: auto;
-}
-
-.page-title {
-    text-align: center;
-    padding: 65px 20px;
-    background-color: #3D5A80;
-    border-bottom: 1px solid #98C1D9;
-}
-
-.page-title h1 {
-    font-size: 40px;
-    color: #E0FBFC;
-    margin-bottom: 10px;
-}
-
-.page-title p {
-    color: #98C1D9;
-}
-
-/* Hero */
-.hero {
-    min-height: 430px;
-    background-color: #293241;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 30px;
-}
-
-.hero h1 {
-    font-size: 50px;
-    color: #98C1D9;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    font-size: 18px;
-    margin-bottom: 25px;
-}
-
-/* Buttons */
-.button {
-    display: inline-block;
-    background-color: #EE6C4D;
-    color: #293241;
-    padding: 12px 28px;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 4px;
-}
-
-.button:hover {
-    background-color: #98C1D9;
-}
-
-/* Products */
-.products {
-    padding: 60px 0;
-    text-align: center;
-}
-
-.products h2 {
-    color: #98C1D9;
-    font-size: 30px;
-    margin-bottom: 10px;
-}
-
-.section-description {
-    color: #E0FBFC;
-    margin-bottom: 30px;
-}
-
-/* Product sections */
-.product-section {
-    width: 100%;
-    padding: 0;
-    margin: 0 0 55px 0;
-    scroll-margin-top: 20px;
-}
-
-.product-banner {
-    width: 100%;
-    height: 500px;
-    overflow: hidden;
-}
-
-.product-banner img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.product-caption {
-    width: 100%;
-    background-color: #3D5A80;
-    border-bottom: 3px solid #EE6C4D;
-    padding: 30px 8%;
-}
-
-.product-caption h2 {
-    color: #E0FBFC;
-    font-size: 30px;
-    margin-bottom: 12px;
-}
-
-.product-caption p {
-    color: #E0FBFC;
-    font-size: 17px;
-    max-width: 900px;
-    line-height: 1.8;
-}
-
-.product-label {
-    color: #EE6C4D;
-    font-size: 12px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    margin-bottom: 8px;
-}
-
-/* About and contact */
-.content-section {
-    padding: 55px 0;
-}
-
-.content-section h2 {
-    color: #98C1D9;
-    margin-bottom: 15px;
-}
-
-.content-section p {
-    color: #E0FBFC;
-    max-width: 850px;
-    margin-bottom: 15px;
-}
-
-/* Team */
 .team-section {
-    padding: 60px 8%;
-    background-color: #3D5A80;
+    width: 100%;
+    padding: 65px 8%;
+    background-color: #293241;
+    border-top: 2px solid #3D5A80;
 }
 
 .team-section h2 {
     text-align: center;
     color: #E0FBFC;
     font-size: 32px;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 .team-intro {
@@ -253,25 +23,54 @@ nav a:hover,
     margin-bottom: 40px;
 }
 
+/* Team member layout */
 .team-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 25px;
-    max-width: 1200px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1400px;
     margin: auto;
 }
 
+/* Individual team cards */
 .team-member {
-    background-color: #293241;
+    background-color: #3D5A80;
     border: 1px solid #98C1D9;
     border-radius: 8px;
-    padding: 20px;
+    padding: 18px;
     text-align: center;
-    min-height: 280px;
+    transition: transform 0.2s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+}
+
+/* Image placeholder */
+.team-image {
+    width: 100%;
+    height: 190px;
+    background-color: #293241;
+    border: 1px dashed #98C1D9;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-bottom: 18px;
+    color: #98C1D9;
+}
+
+/* Actual team images */
+.team-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .team-member h3 {
-    color: #EE6C4D;
+    color: #E0FBFC;
+    font-size: 18px;
     margin-bottom: 5px;
 }
 
@@ -280,60 +79,47 @@ nav a:hover,
     font-size: 14px;
 }
 
-/* Contact */
-.contact-details {
+/* Responsive layout */
+@media (max-width: 1100px) {
+    .team-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 420px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =================================
+   DISCOVER CORTIZOL SECTION
+================================= */
+
+.discover-section {
+    width: 100%;
+    padding: 65px 8%;
     background-color: #3D5A80;
-    padding: 25px;
-    border: 1px solid #98C1D9;
-    border-radius: 8px;
-    max-width: 600px;
-}
-
-/* Footer */
-footer {
-    background-color: #1c2533;
-    padding: 25px;
+    border-top: 2px solid #98C1D9;
     text-align: center;
-    color: #98C1D9;
-    font-size: 13px;
-    margin-top: 30px;
 }
 
-footer a {
-    color: #EE6C4D;
-    text-decoration: none;
+.discover-section h2 {
+    color: #E0FBFC;
+    font-size: 32px;
+    margin-bottom: 15px;
 }
 
-/* Mobile */
-@media (max-width: 750px) {
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
-    .hero h1 {
-        font-size: 34px;
-    }
-
-    .page-title h1 {
-        font-size: 32px;
-    }
-
-    .container {
-        width: 90%;
-    }
-
-    .product-banner {
-        height: 280px;
-    }
-
-    .product-caption {
-        padding: 25px 6%;
-    }
+.discover-section p {
+    color: #E0FBFC;
+    font-size: 16px;
+    max-width: 700px;
+    margin: 0 auto 25px auto;
+    line-height: 1.8;
 }
